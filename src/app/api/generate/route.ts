@@ -67,7 +67,7 @@ export async function POST(req: NextRequest) {
       ? `Update this existing website project according to the request. Return every file needed for the complete updated project.\n\nREQUEST:\n${prompt}\n\nEXISTING PROJECT FILES:\n${files.map(f => `--- ${f.path} ---\n${f.content}`).join("\n\n")}`
       : `Create a complete website project for this brief:\n${prompt}`;
 
-    const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+    const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
     const upstream = await fetch(endpoint, {
       method: "POST",
