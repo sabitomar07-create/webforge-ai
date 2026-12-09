@@ -45,9 +45,10 @@ Open http://localhost:3000.
 
 1. Push this project to a GitHub repository.
 2. Import that repository into Vercel.
-3. Add `GEMINI_API_KEY` under Project Settings → Environment Variables (Production, Preview and Development as needed).
-4. Optionally set `GEMINI_MODEL` to a supported Gemini model.
-5. Deploy and test generation.
+3. Confirm the Vercel framework preset is **Next.js** and leave Root Directory and Output Directory at their defaults (do not set Output Directory to `public`).
+4. Add `GEMINI_API_KEY` under Project Settings → Environment Variables (Production, Preview and Development as needed).
+5. Optionally set `GEMINI_MODEL` to a supported Gemini model.
+6. Deploy and test generation.
 
 ## Important limitations
 
